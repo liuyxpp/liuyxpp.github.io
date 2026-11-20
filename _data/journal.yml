@@ -1,5 +1,30 @@
 # Yi-Xin Liu's Publications - Journal articles
 
+- title: "Accelerating Polymer Self-Consistent Field Theory with Robust Preconditioned Acceleration Algorithms"
+  volume: NA
+  issue:
+  page: Accepted
+  year: 2026
+  author:
+    - given: Jun-Yang
+      given_initial: J. Y.
+      family: Liu
+    - given: Yu-Chen
+      given_initial: Y. C.
+      family: Zhang
+    - given: Yi-Xin
+      given_initial: Y. X.
+      family: Liu
+      role: "main corr"
+  journal:
+    fullname: Journal of Physical Chemistry B
+    abbreviation: J. Phys. Chem. B
+  URL: NA
+  type: article
+  DOI: NA
+  fulltext:
+  language: english
+
 - title: "Accelerating Field-Based Simulations of Block Copolymers by Exploring
     Symmetry of Chain Architectures"
   volume: 44
