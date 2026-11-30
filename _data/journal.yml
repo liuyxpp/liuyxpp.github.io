@@ -3,7 +3,7 @@
 - title: "Accelerating Polymer Self-Consistent Field Theory with Robust Preconditioned Acceleration Algorithms"
   volume: NA
   issue:
-  page: Accepted
+  page: ASAP
   year: 2026
   author:
     - given: Jun-Yang
@@ -19,9 +19,9 @@
   journal:
     fullname: Journal of Physical Chemistry B
     abbreviation: J. Phys. Chem. B
-  URL: NA
+  URL: https://doi.org/10.1021/acs.jpcb.6c05036
   type: article
-  DOI: NA
+  DOI: 10.1021/acs.jpcb.6c05036
   fulltext:
   language: english
 
