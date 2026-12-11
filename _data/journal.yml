@@ -1,10 +1,11 @@
 # Yi-Xin Liu's Publications - Journal articles
 
 - title: "Accelerating Polymer Self-Consistent Field Theory with Robust Preconditioned Acceleration Algorithms"
-  volume: NA
-  issue:
-  page: ASAP
+  volume: 130
+  issue: 49
+  page: 13458-13469
   year: 2026
+  date: 2026-12-10
   author:
     - given: Jun-Yang
       given_initial: J. Y.
@@ -22,7 +23,7 @@
   URL: https://doi.org/10.1021/acs.jpcb.6c05036
   type: article
   DOI: 10.1021/acs.jpcb.6c05036
-  fulltext:
+  fulltext: jpcb202601.pdf
   language: english
 
 - title: "Accelerating Field-Based Simulations of Block Copolymers by Exploring
